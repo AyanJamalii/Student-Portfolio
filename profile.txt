@@ -3,3 +3,5 @@ Roll Num: 2026F-BCS-044
 Section: A
 Course: CS-129L (ICT LAB)
 Lab: Lab 12 - Git and Github
+Department: Computer Science (BCS)
+Semester: 1st Semester
